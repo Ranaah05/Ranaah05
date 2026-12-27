@@ -36,29 +36,14 @@
   <img alt="Projects" src="./assets/h-projects-light.svg" width="100%">
 </picture>
 
-<a href="https://ranerchow.vercel.app/earshot"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/p-earshot-dark.svg"><img alt="Earshot: See what people nearby are listening to on Spotify, on a globe. Sharing is opt-in and anonymous. Built by a team of four in a full stack class. The code is in a private team repo." src="./assets/p-earshot-light.svg" width="100%"></picture></a>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sep-dark.svg"><img alt="" src="./assets/sep-light.svg" width="100%"></picture>
-
-<a href="https://ranerchow.vercel.app/attrition"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/p-attrition-dark.svg"><img alt="Employee Attrition: Can you predict who will leave a company? My group tested six models, and plain logistic regression tied for first." src="./assets/p-attrition-light.svg" width="100%"></picture></a>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sep-dark.svg"><img alt="" src="./assets/sep-light.svg" width="100%"></picture>
-
-<a href="https://github.com/3lenavan/Split-It-Up"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/p-splititup-dark.svg"><img alt="Split It Up: A full-stack mobile app for shared expenses. Create a group, log what everyone paid, and see who owes whom at a glance." src="./assets/p-splititup-light.svg" width="100%"></picture></a>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sep-dark.svg"><img alt="" src="./assets/sep-light.svg" width="100%"></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/p-marine-dark.svg"><img alt="Marine Debris Geospatial Analytics: Interactive maps built from years of beach cleanup data to find where debris collects along the coast, made with a coastal conservation non-profit." src="./assets/p-marine-light.svg" width="100%"></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sep-dark.svg"><img alt="" src="./assets/sep-light.svg" width="100%"></picture>
-
-<a href="https://github.com/Ranaah05/Robot-Car"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/p-robot-dark.svg"><img alt="Robot Car: An Arduino car you control over Bluetooth. It has a sonar that turns left and right, a sensor that reads color, and a small screen." src="./assets/p-robot-light.svg" width="100%"></picture></a>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sep-dark.svg"><img alt="" src="./assets/sep-light.svg" width="100%"></picture>
-
-<a href="https://github.com/Ranaah05/obsidian-job-tracker"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/p-clipper-dark.svg"><img alt="Job Application Clipper: Clip a job posting and an LLM pulls out the key fields, then a script de-duplicates the entry and syncs it to a shared dashboard." src="./assets/p-clipper-light.svg" width="100%"></picture></a>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sep-dark.svg"><img alt="" src="./assets/sep-light.svg" width="100%"></picture>
+<p>
+  <a href="https://ranerchow.vercel.app/earshot"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/row-earshot-dark.webp"><img src="./assets/row-earshot-light.webp" width="406" alt="Earshot: See what people nearby play on Spotify. React · Node · Express · MongoDB."></picture></a>
+  <a href="https://ranerchow.vercel.app/attrition"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/row-attrition-dark.webp"><img src="./assets/row-attrition-light.webp" width="406" alt="Employee Attrition: Predicting who will leave a company. Python · pandas · scikit-learn."></picture></a>
+  <a href="https://github.com/3lenavan/Split-It-Up"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/row-split-dark.webp"><img src="./assets/row-split-light.webp" width="406" alt="Split It Up: A mobile app that works out who owes whom. React Native · Expo · Supabase."></picture></a>
+  <a href="https://ranerchow.vercel.app/#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/row-marine-dark.webp"><img src="./assets/row-marine-light.webp" width="406" alt="Marine Debris: Maps of where beach debris collects. Python · Shiny."></picture></a>
+  <a href="https://github.com/Ranaah05/Robot-Car"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/row-robot-dark.webp"><img src="./assets/row-robot-light.webp" width="406" alt="Robot Car: Autonomous car we coded to finish a course. Arduino · C++ · Bluetooth."></picture></a>
+  <a href="https://github.com/Ranaah05/obsidian-job-tracker"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/row-clipper-dark.webp"><img src="./assets/row-clipper-light.webp" width="406" alt="Job Clipper: Saves the key details from a job posting. Gemini API · Apps Script."></picture></a>
+</p>
 
 <br/>
 
