@@ -14,7 +14,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg">
-  <img alt="About Raner: CS student at SNHU, currently a Data Science Intern at ARMI / BioFabUSA" src="./assets/about-light.svg" width="100%">
+  <img alt="About Raner: CS student at SNHU, Data Science Intern at ARMI / BioFabUSA, research mapping beach cleanup data for Blue Ocean Society" src="./assets/about-light.svg" width="100%">
 </picture>
 
 <br/>
